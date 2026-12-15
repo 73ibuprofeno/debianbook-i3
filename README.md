@@ -158,10 +158,10 @@ Não há muito o que comentar, apenas veja.
 Essa configuração (no arquivo de configuração do i3) exibe bordas coloridas de sua preferencia pelas janelas, deixando a aparencia do seu desktop ter personalidade.
 
 # Explicando arquivos
-config - configuração do i3 ```(~/.config/i3/config)```
-config.ini - configuração da polybar ```(~/.config/polybar/config.ini)```
-config.rasi - configuração do rofi ```(~/.config/rofi/config.rasi)```
-alacritty.toml - configuração do alacritty ```(~/.config/alacritty/alacritty.toml)```
+- config - configuração do i3 ```(~/.config/i3/config)```
+- config.ini - configuração da polybar ```(~/.config/polybar/config.ini)```
+- config.rasi - configuração do rofi ```(~/.config/rofi/config.rasi)```
+- alacritty.toml - configuração do alacritty ```(~/.config/alacritty/alacritty.toml)```
 
 
 Eu irei deixar os arquivos de configuração públicos nesse repositório, e caso tenha alguma dúvida, me contate pelo Discord, @73ibuprofeno
