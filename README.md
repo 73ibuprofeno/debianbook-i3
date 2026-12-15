@@ -1,7 +1,8 @@
 # Arquivos de configuração - i3
 
 Esse repositorio privado serve para eu explicar e salvar ferramentas que uso para compor meu rice no Debian com i3.
-(Esse repositório contém erros!!! Algumas informações podem não estar totalmente corretas).
+
+**(Esse repositório contém erros!!! Algumas informações podem não estar totalmente corretas).**
 
 ### Fonte
 
