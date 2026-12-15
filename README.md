@@ -165,5 +165,9 @@ Essa configuração (no arquivo de configuração do i3) exibe bordas coloridas 
 - config.rasi - configuração do rofi ```(~/.config/rofi/config.rasi)```
 - alacritty.toml - configuração do alacritty ```(~/.config/alacritty/alacritty.toml)```
 
+# Prints
+![Print 1](https://file.garden/aWxJgpylm2AE_WmK/2026-12-12_18-23.png)
+![Print 2](https://file.garden/aWxJgpylm2AE_WmK/2026-12-12_23-02.png)
+![Print 3](https://file.garden/aWxJgpylm2AE_WmK/2026-12-15_15-29.png)
 
 Eu irei deixar os arquivos de configuração públicos nesse repositório, e caso tenha alguma dúvida, me contate pelo Discord, @73ibuprofeno
